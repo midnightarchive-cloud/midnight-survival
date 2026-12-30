@@ -1,12 +1,14 @@
 # Midnight Survival
 
-Juego de supervivencia con zombis. Esta página es para **descargar el juego**.
+Juego de supervivencia con zombis. Descarga el juego y su launcher para jugar en solitario o con amigos.
 
-## Descargar (versión 0.6.0)
+## Descargar la versión 0.7.0
 
-- **Windows:** [MidnightSurvival-Windows-0.6.0.exe](https://github.com/midnightarchive-cloud/midnight-survival/releases/download/v0.6.0/MidnightSurvival-Windows-0.6.0.exe)
-- **Mac:** [MidnightSurvival-Mac-0.6.0.dmg](https://github.com/midnightarchive-cloud/midnight-survival/releases/download/v0.6.0/MidnightSurvival-Mac-0.6.0.dmg)
+- [Windows de 64 bits · Instalador EXE](https://github.com/midnightarchive-cloud/midnight-survival/releases/download/v0.7.0/MidnightSurvival-Windows-0.7.0.exe)
+- [macOS para Apple Silicon e Intel · Imagen DMG](https://github.com/midnightarchive-cloud/midnight-survival/releases/download/v0.7.0/MidnightSurvival-Mac-0.7.0.dmg)
 
-Cómo instalarlo: [instrucciones](https://github.com/midnightarchive-cloud/midnight-survival/releases/tag/v0.6.0).
+**Si vienes de la 0.6, instala la 0.7.0 una vez.** Este cambio de renderizador requiere una base nueva. El launcher descargará automáticamente los próximos parches compatibles al abrir el juego con conexión a internet.
 
-Las actualizaciones llegan solas: al abrir el juego, el launcher las descarga.
+Para jugar en cooperativo, comprueba que todo el grupo tenga la misma versión.
+
+[Instrucciones, novedades y verificación de las descargas](https://github.com/midnightarchive-cloud/midnight-survival/releases/tag/v0.7.0)
